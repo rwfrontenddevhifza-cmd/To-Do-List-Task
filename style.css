@@ -1,0 +1,83 @@
+*{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+    body{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(135deg,#4facfe,#00f2fe);
+    }
+    .todo-app{
+      background:#fff;
+      width:350px;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    }
+    .todo-app h2{
+      text-align:center;
+      margin-bottom:15px;
+      color:#333;
+    }
+    .input-box{
+      display:flex;
+      gap:10px;
+      margin-bottom:15px;
+    }
+    .input-box input{
+      flex:1;
+      padding:10px;
+      border:1px solid #ccc;
+      border-radius:5px;
+      outline:none;
+    }
+    .input-box button{
+      padding:10px 15px;
+      border:none;
+      background:#4facfe;
+      color:#fff;
+      border-radius:5px;
+      cursor:pointer;
+    }
+    .input-box button:hover{
+      background:#2f80ed;
+    }
+    ul{
+      list-style:none;
+    }
+    ul li{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:10px;
+      background:#f4f4f4;
+      margin-bottom:8px;
+      border-radius:5px;
+    }
+    ul li.completed .task{
+      text-decoration:line-through;
+      color:gray;
+    }
+    .actions button{
+      border:none;
+      background:none;
+      cursor:pointer;
+      margin-left:5px;
+      font-size:14px;
+    }
+    .actions .edit{
+      color:white;
+      background-color: green;
+      padding: 10px;
+      border-radius: 10px;
+    }
+    .actions .delete{
+      color:white;
+      background-color: red;
+      padding: 10px;
+      border-radius: 10px;
+    }
